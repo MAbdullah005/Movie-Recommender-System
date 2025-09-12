@@ -1,2 +1,4 @@
-./similarity.pkl
-./myenv
+similarity.pkl
+myenv
+movies.pkl
+vectors.pkl
